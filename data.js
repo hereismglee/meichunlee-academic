@@ -34,8 +34,8 @@ const INFO = {
     { label: "CRC",                 url: "https://crcolab.art" },
     { label: "Academia Sinica",     url: "https://www.ioe.sinica.edu.tw/Researcher/Detail?id=2B825C73-8298-4165-9A8A-0D77A691AD35&filter=0FE6C6C6-2BBC-4AEE-84B1-86AD34DF7D6E&SiteID=7921f623-6591-422e-a2b3-4536cb7bddf9" },
   ],
-  tags_en: ["g0v nobody", "CRC co-founder", "Academia Sinica", "PhD · UC Davis", "MPhil · Cambridge"],
-  tags_zh: ["g0v 沒有人", "CRC 共同創辦人", "中央研究院", "博士 · UC Davis", "碩士 · Cambridge"],
+  tags_en: ["g0v nobody", "CRC founder", "Academia Sinica", "PhD · UC Davis", "MPhil · Cambridge"],
+  tags_zh: ["g0v 沒有人", "CRC 創辦人", "中央研究院", "博士 · UC Davis", "碩士 · Cambridge"],
 };
 
 
